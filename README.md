@@ -12,6 +12,13 @@ The project demonstrates:
 - n8n workflow
 
 ---
+## 📝 Implementation Note
+
+The WhatsApp Sandbox was initially configured using Twilio, and the webhook was successfully connected and tested through n8n using a public ngrok URL.
+
+During the final documentation stage, Twilio required SMS verification for account access, and the verification code could not be delivered at that time due to a temporary SMS delivery issue. As a result, additional Twilio screenshots could not be captured.
+
+The webhook integration, workflow, conversation design, and project documentation remain complete and are included in this repository.
 
 ## Chosen Niche
 
@@ -73,4 +80,29 @@ Human Handoff
 
 ## Author
 
-Nabeel Alam
+Nabeel Alam---
+
+## 📸 Project Screenshots
+
+### n8n Workflow
+
+![n8n Workflow](Screenshots/n8n.png)
+
+### Webhook Success
+
+![Webhook Success](Screenshots/webhook.png)
+
+### ngrok Running
+
+![ngrok Running](Screenshots/ngrok.png)
+
+## ✅ Project Completion Status
+
+- ✔ Conversation Flow Designed
+- ✔ Bot Messages Written
+- ✔ n8n Workflow Created
+- ✔ Webhook Tested Successfully
+- ✔ ngrok Connected
+- ✔ GitHub Repository Submitted
+- ✔ Project Documentation Completed
+- ⚠ Twilio login screenshots unavailable due to temporary SMS verification issue
